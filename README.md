@@ -15,7 +15,6 @@ Based in Wroclaw, Poland. Open to Full Stack, Frontend, and Product Engineering 
 | [BookSwap](https://github.com/DanOhurtsov/bookswap) | Next.js, NestJS, PostgreSQL, Prisma — physical book sharing, transactional lending workflows, search and notifications. In active development. |
 | [Secrets Manager](https://github.com/DanOhurtsov/secrets-manager) | NestJS, React, PostgreSQL, Docker — self-hosted secrets management, envelope encryption, access controls and CLI injection. Open-source MVP. |
 | [PDF Insight](https://github.com/DanOhurtsov/pdf-insight) | React, TypeScript, PDF.js, Cloudflare Workers AI, Zod — browser-side extraction and validated structured AI output. [Demo](https://danohurtsov.github.io/pdf-insight/). |
-| [Football Match Simulation](https://github.com/DanOhurtsov/sportradar-task) | NestJS, TypeScript, Socket.IO — a small coding exercise with real-time updates and unit and end-to-end tests. |
 
 ## Core technologies
 
